@@ -1,0 +1,22 @@
+from tkinter import *
+def miles_to_km():
+    miles=float(miles_input.get())
+    km=miles*1.609
+    kilometer_result_label.config(text=f"{km}")
+window=Tk()
+window.title("Miles to Kilometer Converter")
+window.geometry("350x250")
+window.config(bg="white")
+miles_input=Entry(width=10,bg="white",fg="black",insertbackground="black")
+miles_input.grid(column=1,row=0,padx=10,pady=10)
+miles_label=Label(text="Miles",bg="white",fg="black")
+miles_label.grid(column=2,row=0)
+is_equal_label=Label(text="is equal to",bg="white",fg="black")
+is_equal_label.grid(column=0,row=1,padx=10)
+kilometer_result_label=Label(text="0",bg="white",fg="black")
+kilometer_result_label.grid(column=1,row=1)
+kilometer_label=Label(text="Km",bg="white",fg="black")
+kilometer_label.grid(column=2,row=1)
+calculate_button=Button(text="Calculate",command=miles_to_km)
+calculate_button.grid(column=1,row=2,pady=10)
+window.mainloop()
