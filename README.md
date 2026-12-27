@@ -20,15 +20,19 @@ This repository contains projects developed while completing a comprehensive Pyt
 * BlackJack
 * Pong Game
 * Treasure Hunt
+* Snake Game
 * Coffee Machine
+* Quiz Game
 * Rock Paper Scissors
 * Hangman
 * Caeser Cipher
 * Hirst Painting
 * Etch A Sketch
+* Secret Auction Bid
 * Turtle Race Game
 * Mail Merge Project
 * USA State Game
+* Password Manager
 
 ### More Projects
 
